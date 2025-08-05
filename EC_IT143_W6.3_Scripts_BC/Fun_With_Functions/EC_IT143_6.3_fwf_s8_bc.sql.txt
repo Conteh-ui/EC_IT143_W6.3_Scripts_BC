@@ -1,0 +1,28 @@
+/*****************************************************************************************************************
+NAME:    EC_IT143_6.3_fwf_s8_bc.sql
+PURPOSE: Ask the next question: How to extract the last name from the contact name?
+
+MODIFICATION LOG:
+Ver      Date        Author        Description
+-----   ----------   -----------   -------------------------------------------------------------------------------
+1.0     08/05/2025   Baimba Conteh  Created script to ask the next logical question.
+
+RUNTIME: 
+0s
+
+NOTES: 
+Now that I've successfully created a function to extract the first name, I'm curious:
+How can I extract the last name from the full contact name?
+This would help me split names into first and last for reporting or sorting.
+I will now begin the Answer-Focused Approach again to build a udf_GetLastName function.
+
+******************************************************************************************************************/
+
+-- Q2: How can I extract the last name from the ContactName column?
+-- A2: I will create a new scalar function called udf_GetLastName that returns the part after the first space.
+
+-- Next steps:
+-- 1. Research how to get text after the first space in SQL Server
+-- 2. Test with CHARINDEX and RIGHT functions
+-- 3. Create the function
+-- 4. Test it on the Customers table
